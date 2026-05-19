@@ -81,3 +81,15 @@ cd mobile
 - vite, @vitejs/plugin-react
 - tailwindcss, @tailwindcss/vite
 - leaflet, react-leaflet, leaflet.markercluster
+  <img width="921" height="844" alt="image" src="https://github.com/user-attachments/assets/f9b30f9e-8282-4cd0-a094-2bbfa7364fd0" />
+  <img width="953" height="682" alt="image" src="https://github.com/user-attachments/assets/5c9fe244-2d10-45c9-adff-a639891e0a3c" />
+  <img width="939" height="715" alt="image" src="https://github.com/user-attachments/assets/db0de5a5-d607-49d2-8bbb-1f20986d1dd7" />
+  <img width="936" height="596" alt="image" src="https://github.com/user-attachments/assets/cd911e27-ef4c-46bb-8be4-6f0c0fe74e77" />
+  <img width="438" height="571" alt="image" src="https://github.com/user-attachments/assets/4caf13f7-5413-40f5-bb68-4a2a4f9cabd3" />
+  
+
+
+
+
+
+
